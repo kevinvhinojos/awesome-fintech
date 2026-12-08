@@ -22,6 +22,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [PayPal Checkout Components](https://github.com/paypal/paypal-checkout-components) – Official JavaScript integration components for PayPal Buttons and Checkout experiences.
 - [React Native Payments](https://github.com/naoufal/react-native-payments) – Cross-platform library for adding Apple Pay and Google Pay to React Native applications.
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) – MIT-licensed MCP servers, OpenAPI 3.0.3, and Agent Skill for Ed25519 prepaid spend-only virtual Visa/Mastercard issuance, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening (`tron_usdt`, `eth`, `btc`) with zero crypto-withdrawal endpoints.
 
 ## Banking Infrastructure
 - [Apache Fineract](https://github.com/apache/fineract) – Apache project providing core banking functionality used by financial institutions serving the underbanked.
